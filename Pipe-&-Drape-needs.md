@@ -31,17 +31,18 @@ The proscenium are the two large legs that sit at the front of the stage, one on
 * 2 x 8' x 14' drape
 
 ##The Bordello uses the following:
-Backdrop    
+**Backdrop**    
 * 2 x 14' verticals
 * 1 x 12'-16' adjustable horizontal
 * 2 x hvy bases
 * 2 x 14' x14' drapes   
-Legs (one each side of the stage)
+
+**Legs** (one each side of the stage)
 * 2 x 8' verticals
 * 1 x 8' horizontal
 * 2 x lt bases
 * 2 x 8'x8' drape   
-(Total:
+_Total:_
 * 4 x 8' verticals
 * 2 x 8' horizontal
 * 4 x lt bases
