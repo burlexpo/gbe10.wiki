@@ -35,7 +35,7 @@ Backdrop
 * 2 x 14' verticals
 * 1 x 12'-16' adjustable horizontal
 * 2 x hvy bases
-* 2 x 14' x14' drapes
+* 2 x 14' x14' drapes   
 Legs (one each side of the stage)
 * 2 x 8' verticals
 * 1 x 8' horizontal
