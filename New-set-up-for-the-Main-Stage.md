@@ -19,3 +19,4 @@ Lights are:
 * *back light* hung off the back of the stage and slightly below
 * *cyc lights* R40 borderlights on floor behind stage pointing up a cyc
 * *follow spot, fixed spot, gobo* all at rear of house
+* *switchable outlets* two switchable outlets on stage for special brought by performers(i.e., a fan)
